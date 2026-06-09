@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data and models (keep sample_AAPL.csv, ignore downloaded CSVs)
+data/*.csv
+!data/sample_AAPL.csv
+models/*.pkl
+
+# Generated outputs
+plots/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Env files
+.env
+*.env

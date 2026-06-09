@@ -1,0 +1,18 @@
+# Core data / ML
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+
+# Stock data
+yfinance>=0.2.36
+
+# Plotting
+matplotlib>=3.7
+seaborn>=0.13
+
+# Optional – deep learning
+# tensorflow>=2.13          # Uncomment for LSTMModel
+
+# Dev / testing
+pytest>=7.4
